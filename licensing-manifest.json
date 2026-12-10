@@ -1,0 +1,11 @@
+{
+  "artifact": "npm-decimal",
+  "platform": "any",
+  "generator": "@primebrick/licensing-engine",
+  "counts": {
+    "total": 0,
+    "families": {}
+  },
+  "platformExcluded": [],
+  "packages": []
+}
