@@ -51,6 +51,32 @@ ANY turn and for ANY judgment call, the resolution order is fixed:
 4. **MANDATORY BLOCKER**: Once the file is saved, output this exact message in the chat: *"Planning complete. I have created the plan file inside your ai-plans folder. Awaiting approval."* 
 5. **HALT EXECUTION**: Stop immediately. **DO NOT** execute any coding, terminal commands, or subagents until the user explicitly sends the keyword: **"PROCEED"**.
 
+## TIC verification is mandatory — TOC is transcription, never analysis
+
+Every form of investigation that does not modify product code is not
+merely allowed in TIC — it is **mandatory** whenever a question about
+the world is open: reading code, running existing tests, probe specs,
+spike scripts, simulations, database queries, API probes against the
+live stack, web research. If a question can be answered by any of these
+means it MUST be answered inside TIC, with the evidence recorded in the
+plan. Writing "verify in TOC" (or equivalent) inside a plan is itself a
+protocol violation — TIC is not finished while any checkable question
+remains open.
+
+TOC executes the plan and nothing else — transcription, never analysis:
+
+- **Analysis in TOC is forbidden** — an open question surfacing in TOC
+  means the plan is defective: stop, return to TIC, never improvise the
+  answer mid-execution.
+- **Anomaly or drift → STOP → user** — unexpected behavior, divergence
+  between plan and world, missing prerequisites halt the turn
+  immediately and are reported; never absorbed, never adapted silently.
+- **Every TOC ends with the definitive E2E test** — the persistent spec
+  GREEN in-session plus the end-user proof on the real stack
+  (browser/HTTP/DB): the result as the user sees it, never the
+  mechanism, never assumptions.
+
+
 ## Tests are deliverables — final specs from the first write
 
 Every behavioral verification written during a task MUST land as a

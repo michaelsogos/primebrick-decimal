@@ -1,0 +1,14 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "primebrick-npm-decimal-licensing",
+  "documentNamespace": "https://primebrick.dev/spdx/npm-decimal/any",
+  "creationInfo": {
+    "creators": [
+      "Tool: primebrick-licensing-engine"
+    ],
+    "created": "build-time"
+  },
+  "packages": []
+}
